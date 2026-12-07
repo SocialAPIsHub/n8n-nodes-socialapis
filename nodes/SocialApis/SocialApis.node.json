@@ -6,12 +6,12 @@
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://github.com/SocialAPIsHub/n8n-nodes-socialapis#credentials"
+				"url": "https://docs.socialapis.io/getting-started/quick-start"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.socialapis.io/"
+				"url": "https://docs.socialapis.io/integrations/n8n"
 			}
 		]
 	}

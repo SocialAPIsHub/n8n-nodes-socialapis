@@ -13,7 +13,7 @@ export class SocialApisApi implements ICredentialType {
 
 	icon: Icon = { light: 'file:../icons/socialapis.svg', dark: 'file:../icons/socialapis.dark.svg' };
 
-	documentationUrl = 'https://github.com/SocialAPIsHub/n8n-nodes-socialapis#credentials';
+	documentationUrl = 'https://docs.socialapis.io/getting-started/quick-start';
 
 	properties: INodeProperties[] = [
 		{

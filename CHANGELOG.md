@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.2.3] — 2026-12-07
+
+### Changed
+
+- Node metadata links point to the SocialAPIs docs: **primary documentation** is the n8n guide (https://docs.socialapis.io/integrations/n8n), **credential documentation** and the credential's docs link are the quick start, where you get your API key (https://docs.socialapis.io/getting-started/quick-start). No change to operations or parameters.
+
 ## [0.2.2] — 2026-10-16
 
 ### Added
